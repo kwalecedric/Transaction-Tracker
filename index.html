@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!--TOP HEADER-->
+        <div class="header">
+            <div>
+                <p class="subtitle">Sara Money- Demo</p>
+                <h1>Transaction Tracker</h1>
+            </div>
+            <div class="account-badge">
+                Account: <strong>***4821</strong>
+            </div>
+        </div>
+    </div>
+    <!-- SUMMARY CARDS -->
+    <div class="summary-grid">
+      <div class="summary-card">
+        <p class="card-label">Total transactions</p>
+        <p class="card-number">6</p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Successful</p>
+        <p class="card-number success">3</p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Pending</p>
+        <p class="card-number pending">2</p>
+      </div>
+      <div class="summary-card">
+        <p class="card-label">Failed</p>
+        <p class="card-number failed">1</p>
+      </div>
+    </div>
+
+      <!-- FILTER BUTTONS -->
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterTx('all')">All</button>
+      <button class="filter-btn" onclick="filterTx('pending')">Pending</button>
+      <button class="filter-btn" onclick="filterTx('failed')">Failed</button>
+      <button class="filter-btn" onclick="filterTx('success')">Success</button>
+    </div>
+
+    <!-- TRANSACTION LIST (filled by JavaScript) -->
+    <div id="tx-list"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

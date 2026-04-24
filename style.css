@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #111;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.account-badge {
+  background: #e8e8e8;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* SUMMARY CARDS */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.summary-card {
+  background: #e8e8e8;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.card-label {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.card-number {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.card-number.success { color: #1a7a4a; }
+.card-number.pending { color: #a06000; }
+.card-number.failed  { color: #b00020; }
+
+/* FILTER BUTTONS */
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 6px 16px;
+  border-radius: 99px;
+  border: 1px solid #ccc;
+  background: transparent;
+  color: #555;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.filter-btn.active {
+  background: #111;
+  color: #fff;
+  border-color: #111;
+}
+
+/* TRANSACTION CARDS */
+.tx-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.tx-info { flex: 1; }
+
+.tx-name {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.tx-meta {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.tx-note {
+  font-size: 13px;
+  color: #888;
+}
+
+.tx-right {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.tx-amount {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* STATUS BADGES */
+.badge {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 99px;
+  border: 1px solid;
+  display: inline-block;
+}
+
+.badge.success { background: #e6f4ed; color: #1a7a4a; border-color: #a8d5b5; }
+.badge.pending  { background: #fff7e6; color: #a06000; border-color: #f0cc80; }
+.badge.failed   { background: #fdecea; color: #b00020; border-color: #f5a8a8; }
